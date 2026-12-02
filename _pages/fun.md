@@ -1,6 +1,7 @@
 ---
 permalink: /fun/
 title: "Fun"
+published: false  # hidden for now; delete this line to bring the page back
 author_profile: true
 extra_css:
   - /assets/css/fun.css

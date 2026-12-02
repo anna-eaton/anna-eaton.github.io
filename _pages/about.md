@@ -40,4 +40,4 @@ More on my [talks page](/talks/) and in my [CV](/files/cv.pdf).
 
 ## Outside research
 
-I sing with the Stanford Chamber Chorale, sail J-70s in the Sequoia Yacht Club league, and train Brazilian jiu-jitsu. There's more about that, plus a puzzle and a Game of Life you can play with, on my [fun page](/fun/).
+I sing with the Stanford Chamber Chorale, sail J-70s in the Sequoia Yacht Club league, and train Brazilian jiu-jitsu.
